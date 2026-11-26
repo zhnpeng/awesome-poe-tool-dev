@@ -76,6 +76,11 @@
   <td>✔</td>
   <td></td>
 </tr>
+<tr>
+  <td>🌐 <a href="https://webpob.pages.dev/">WebPoB</a> — <a href="https://github.com/zhnpeng/WebPoB">Source</a></td>
+  <td>✔</td>
+  <td>✔</td>
+</tr>
 
 
 <tr>
